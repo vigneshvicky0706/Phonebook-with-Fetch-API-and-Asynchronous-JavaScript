@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phonebook App</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lottie -->
+  <script src="https://unpkg.com/lottie-web@5.12.2/build/player/lottie.min.js"></script>
+</head>
+<body>
+
+  <audio id="clickSound" src="freesound_community-button-pressed-38129.mp3" preload="auto"></audio>
+
+  <div class="container">
+
+    <div id="lottiePhone"></div>
+    <h1>📞 Phonebook</h1>
+
+    <form id="contactForm">
+      <input type="hidden" id="contactId">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <button type="submit">Save Contact</button>
+    </form>
+
+    <button type="button" onclick="generate100Contacts()">
+      ⚡ Generate 100 Contacts
+    </button>
+
+    <input type="text" id="search" placeholder="Search by name or number">
+
+    <ul id="contactList"></ul>
+
+    <div class="pagination">
+      <button onclick="prevPage()">⬅ Prev</button>
+      <span id="pageInfo"></span>
+      <button onclick="nextPage()">Next ➡</button>
+    </div>
+
+  </div>
+
+ 
+
+<!-- Background Video -->
+<video autoplay muted loop playsinline id="bgVideo">
+  <source src="istockphoto-1616897621-640_adpp_is.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
